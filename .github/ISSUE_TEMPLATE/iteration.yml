@@ -1,0 +1,22 @@
+name: Product iteration
+description: Record a user problem, decision and validation result
+title: "[Iteration]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: User problem
+      description: Who encountered what problem, in which workflow?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed change and alternatives
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Acceptance metric
+      description: What observable result proves this iteration works?
+    validations:
+      required: true
