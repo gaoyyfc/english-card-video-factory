@@ -1,0 +1,15 @@
+node_modules/
+.episode-workspaces/
+.remotion/
+out/
+dist/
+.cache/
+.env
+.env.*
+!.env.example
+*.mp4
+*.mp3
+*.wav
+*.log
+public/audio/
+public/bgm/
